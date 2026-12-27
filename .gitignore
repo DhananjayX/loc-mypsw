@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Password vaults: never commit these. The app keeps its vault in
+# ~/.local/share/loc-mypsw/, so this only guards against stray copies.
+vault*.json
+*.vault
+
+# Secrets
+.env
+*.pem
+*.key
+
+# Tool caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Editor and OS files
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
